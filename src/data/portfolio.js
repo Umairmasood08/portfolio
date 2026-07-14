@@ -98,6 +98,11 @@ export const projects = [
       "CORS-enabled API designed for regulatory dashboard integration",
       "Road map includes Louvain community models and PageRank for proxy shell detection",
     ],
+    team: [
+      { name: "Umair Masood", role: "Developed the frontend interface and overall product experience" },
+      { name: "Abdul Samad", role: "Handled model training and AI/ML logic" },
+      { name: "Hafsah Abeer", role: "Managed the APIs, graph integration, and dummy data" },
+    ],
     sampleData: [
       { name: "Yasir Butt", assets: "PKR 145,000,000", income: "PKR 450,000", score: 99.0 },
       { name: "Hamza Mahmood", assets: "PKR 98,000,000", income: "PKR 300,000", score: 99.0 },
@@ -223,9 +228,9 @@ export const projects = [
       "Team project — led frontend development, UI/UX, and PHP integration",
     ],
     team: [
-      { name: "Umair Masood", role: "Frontend development, UI/UX, PHP integration" },
-      { name: "Asma", role: "Database schema design, table creation, ERD" },
-      { name: "Palwasha", role: "Data protection logic, schema support" },
+      { name: "Umair Masood", role: "Developed the frontend and connected the database" },
+      { name: "Asma", role: "Developed the backend logic and created the ER diagrams and database tables" },
+      { name: "Palwasha", role: "Handled documentation" },
     ],
   },
   {
