@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: #76B90044;
+    color: #76B900;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0A0A0A;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #76B900;
+    border-radius: 2px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #8FD000;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-6xl mx-auto px-6 md:px-10 lg:px-16;
+  }
+
+  .nvidia-text {
+    @apply text-[#76B900];
+  }
+
+  .nvidia-glow-text {
+    color: #76B900;
+    text-shadow: 0 0 20px #76B90066, 0 0 40px #76B90033;
+  }
+
+  .nvidia-border {
+    @apply border border-[#76B900]/20;
+  }
+
+  .glass-card {
+    background: linear-gradient(135deg, rgba(21, 21, 21, 0.9), rgba(17, 17, 17, 0.95));
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(118, 185, 0, 0.12);
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-[#76B900] text-black font-semibold font-mono text-sm rounded-sm
+           transition-all duration-300 hover:bg-[#8FD000] hover:shadow-[0_0_20px_#76B90066]
+           active:scale-95 tracking-wider;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 border border-[#76B900] text-[#76B900] font-semibold font-mono text-sm rounded-sm
+           transition-all duration-300 hover:bg-[#76B900]/10 hover:shadow-[0_0_15px_#76B90033]
+           active:scale-95 tracking-wider;
+  }
+
+  .section-label {
+    @apply font-mono text-[#76B900] text-xs tracking-[0.3em] uppercase mb-3;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight;
+  }
+
+  .tag {
+    @apply px-2.5 py-1 text-xs font-mono text-[#76B900] bg-[#76B900]/10 
+           border border-[#76B900]/20 rounded-sm;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #76B900, #8FD000, #76B900);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .border-gradient {
+    border-image: linear-gradient(135deg, #76B900, transparent) 1;
+  }
+
+  .grid-bg {
+    background-image: 
+      linear-gradient(rgba(118, 185, 0, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(118, 185, 0, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Noise texture overlay */
+.noise-overlay::after {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  opacity: 0.015;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  z-index: 9999;
+}
+
+/* Cursor glow effect */
+.cursor-glow {
+  pointer-events: none;
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(118, 185, 0, 0.06) 0%, transparent 70%);
+  transform: translate(-50%, -50%);
+  transition: opacity 0.3s ease;
+  z-index: 0;
+}
