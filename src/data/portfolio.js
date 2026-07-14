@@ -23,9 +23,9 @@ export const personal = {
 };
 
 export const social = {
-  github: "https://github.com/yourusername",
-  linkedin: "https://linkedin.com/in/yourusername",
-  instagram: "https://instagram.com/cryptic.pk",
+  github: "https://github.com/Umairmasood08",
+  linkedin: "https://www.linkedin.com/in/umair-masood-16b563221/",
+  instagram: "https://instagram.com/um4yrr",
   email: "Umairmasood687@gmail.com",
 };
 
@@ -70,7 +70,7 @@ export const projects = [
     title: "AI Tax Fraud Detection Tool",
     description: "An intelligent compliance and security system powered by a custom-trained LLM model optimized to flag financial anomalies and tax evasive behavior.",
     tags: ["Python", "Neo4j", "LLMs", "Graph DB", "REST API"],
-    github: "https://github.com/yourusername/ai-tax-fraud",
+    github: "https://github.com/umairmasood08/ai-data-investigator",
     live: null,
     featured: true,
     category: "AI & Data",
@@ -240,8 +240,8 @@ export const projects = [
     description: "A sleek, professional full-stack corporate portfolio website engineered to showcase heavy engineering projects and client business pipelines.",
     tags: ["React", "Tailwind CSS", "Web Dev"],
     github: "https://github.com/yourusername/crawford-engineering",
-    live: null,
-    featured: false,
+    live: "https://crawfordengineering.com.au",
+    featured: true,
     category: "Full-Stack Web",
     gradient: "from-[#76B900]/20 to-transparent",
     overview: "A bespoke corporate portfolio website built for a heavy engineering firm to present their project portfolio, capabilities, and client pipeline in a polished, professional digital presence.",
