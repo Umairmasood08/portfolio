@@ -67,6 +67,7 @@ export const projects = [
   {
     id: 1,
     slug: "tax-shield",
+    video: "/videos/projects/tax-shield.mp4",
     title: "AI Tax Fraud Detection Tool",
     description: "An intelligent compliance and security system powered by a custom-trained LLM model optimized to flag financial anomalies and tax evasive behavior.",
     tags: ["Python", "Neo4j", "LLMs", "Graph DB", "REST API"],
@@ -109,10 +110,49 @@ export const projects = [
       { name: "Target #1044", assets: "PKR 120,000,000", income: "PKR 800,000", score: 98.4 },
       { name: "Target #2893", assets: "PKR 75,000,000", income: "PKR 200,000", score: 97.9 },
     ],
+    metrics: {
+      entitiesMonitored: 2024,
+      criticalAnomalies: 300,
+      queryLatency: "<50ms",
+      riskScoreRange: "30–99",
+    },
+    engineInternals: [
+      {
+        title: "Bolt Protocol Driver",
+        detail: "The official neo4j Python driver manages encrypted connection strings and secure execution pools over native TCP with UTF-8 encoding.",
+      },
+      {
+        title: "APOC Core Extensions",
+        detail: "Maps raw, unformatted asset values into clean currency visuals at the query runtime, with coalesce-based null defense guarding the risk algorithm against empty fields.",
+      },
+      {
+        title: "Type-Casting Optimization",
+        detail: "Normalizes mixed array types into pure integers via toInteger, eliminating fatal zero-division exceptions during risk calculations.",
+      },
+      {
+        title: "Relationships as First-Class Citizens",
+        detail: "Index-free adjacency links complex ownership networks and family proxies through multi-hop traversals across millions of transactional edges.",
+      },
+    ],
+    roadmap: [
+      {
+        title: "Advanced Graph ML",
+        detail: "Deploy Louvain community models and PageRank algorithms to systematically expose proxy property shell structures and beneficial owners.",
+      },
+      {
+        title: "Predictive Classifiers",
+        detail: "Incorporate adaptive, self-tuning risk scoring networks that replace static floors to dynamically surface unseen evasion methodologies.",
+      },
+      {
+        title: "Enterprise Scaling",
+        detail: "Establish direct transactional pipes to national business registries, core banking ledgers, and global cross-border transaction feeds.",
+      },
+    ],
   },
   {
     id: 2,
     slug: "cryptic-pk",
+    video: "/videos/projects/cryptic-pk.mp4",
     title: "Cryptic PK E-Commerce",
     description: "The full-stack, highly optimized e-commerce engine powering my luxury jewelry brand. Built for high performance, smooth UI transitions, and conversion.",
     tags: ["React", "Node.js", "E-Commerce", "UI/UX"],
@@ -146,6 +186,7 @@ export const projects = [
   {
     id: 3,
     slug: "rfid-attendance",
+    video: "/videos/projects/rfid-attendance.mp4",
     title: "RFID Attendance System",
     description: "A low-level hardware-software integration project using an ESP32 and RC522 module with custom driver routines optimized in Assembly language.",
     tags: ["Assembly", "C++", "ESP32", "RFID", "UART", "SPI"],
@@ -189,6 +230,7 @@ export const projects = [
   {
     id: 4,
     slug: "fitfusion",
+    video: "/videos/projects/fitfusion.mp4",
     title: "FitFusion",
     description: "A robust, full-stack gym membership management application featuring user registration, subscription tracking, and schedule management.",
     tags: ["PHP", "MySQL", "HTML/CSS", "JavaScript", "XAMPP"],
@@ -236,6 +278,7 @@ export const projects = [
   {
     id: 5,
     slug: "crawford-engineering",
+    video: "/videos/projects/crawford-engineering.mp4",
     title: "Crawford Engineering Website",
     description: "A sleek, professional full-stack corporate portfolio website engineered to showcase heavy engineering projects and client business pipelines.",
     tags: ["React", "Tailwind CSS", "Web Dev"],
@@ -264,7 +307,8 @@ export const projects = [
   },
    {
     id: 6,
-    slug: "Cryptic PK portfolio website",
+    slug: "cryptic-pk-portfolio",
+    video: "/videos/projects/cryptic-pk-portfolio.mp4",
     title: "Cryptic PK portfolio website",
     description: "A sleek, professional full-stack corporate portfolio website engineered to showcase Cryptic PK's luxury jewelry collection.",
     tags: ["React", "Tailwind CSS", "Web Dev"],

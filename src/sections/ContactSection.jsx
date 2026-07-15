@@ -1,14 +1,25 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { FiGithub, FiLinkedin, FiTwitter, FiMail, FiSend, FiCheck } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiInstagram, FiMail, FiSend, FiCheck } from 'react-icons/fi';
 import SectionHeader from '../components/SectionHeader';
 import { personal, social } from '../data/portfolio';
 import { staggerContainerVariants, cardVariants } from '../hooks/useScrollAnimation';
 
+// Pulls the real handle straight out of the URL instead of hardcoding it,
+// so it always matches whatever's actually in `social`.
+const usernameFromUrl = (url) => {
+  if (!url) return '';
+  try {
+    return new URL(url).pathname.replace(/^\/|\/$/g, '');
+  } catch {
+    return url;
+  }
+};
+
 const socialLinks = [
-  { label: 'GitHub', href: social.github, icon: FiGithub, handle: '@yourusername' },
-  { label: 'LinkedIn', href: social.linkedin, icon: FiLinkedin, handle: 'in/yourusername' },
-  { label: 'Twitter', href: social.twitter, icon: FiTwitter, handle: '@yourusername' },
+  { label: 'GitHub', href: social.github, icon: FiGithub, handle: `@${usernameFromUrl(social.github)}` },
+  { label: 'LinkedIn', href: social.linkedin, icon: FiLinkedin, handle: usernameFromUrl(social.linkedin) },
+  { label: 'Instagram', href: social.instagram, icon: FiInstagram, handle: `@${usernameFromUrl(social.instagram)}` },
   { label: 'Email', href: `mailto:${social.email}`, icon: FiMail, handle: social.email },
 ];
 

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FiGithub, FiLinkedin, FiTwitter } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiInstagram } from 'react-icons/fi';
 import { personal, social } from '../data/portfolio';
 import { scrollTo } from '../utils/scroll';
 
@@ -29,7 +29,7 @@ export default function Footer() {
             {[
               { href: social.github, Icon: FiGithub },
               { href: social.linkedin, Icon: FiLinkedin },
-              { href: social.twitter, Icon: FiTwitter },
+              { href: social.instagram, Icon: FiInstagram },
             ].map(({ href, Icon }, i) => (
               <a key={i} href={href} target="_blank" rel="noopener noreferrer"
                  className="text-[#606060] hover:text-[#76B900] transition-colors">

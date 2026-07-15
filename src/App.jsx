@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import CursorGlow from './components/CursorGlow';
 import ScrollToTop from './components/ScrollToTop';
+import ScrollRestoration from './components/ScrollRestoration';
 import Loader from './components/Loader';
 
 import HeroSection from './sections/HeroSection';
@@ -61,6 +62,7 @@ export default function App() {
         />
       )}
       <div style={{ visibility: revealed ? 'visible' : 'hidden' }}>
+        <ScrollRestoration />
         <Routes>
           <Route path="/" element={<MainPage heroStart={revealed} />} />
           <Route path="/creative" element={<CreativePage />} />
